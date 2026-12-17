@@ -4,7 +4,7 @@
 const CACHE_PREFIX = 'drawspace-';          // only caches with this prefix are ever touched
 const CACHE_VERSION = 'v1';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
-const SHELL = ['./', './index.html', './manifest.webmanifest',
+const SHELL = ['./', './index.html', './manifest.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
 
 // Install: pre-cache the app shell straight from the network (bypassing the HTTP cache).
